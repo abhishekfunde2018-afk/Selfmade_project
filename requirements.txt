@@ -1,0 +1,12 @@
+selenium
+pytest
+pytest-xdist
+openpyxl
+pytest-html
+pytest-sugar
+pytest-cov
+allure-pytest
+pytest-rerunfailures
+faker
+
+
